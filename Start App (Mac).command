@@ -8,9 +8,9 @@
 # Move into the folder this script lives in, no matter where it's launched from.
 cd "$(dirname "$0")" || exit 1
 
-echo "============================================"
-echo "  Weather App CLI - macOS Launcher"
-echo "============================================"
+echo "=============================================================="
+echo "  Weather App CLI - macOS Launcher (Was made by Oleh Datsyk)"
+echo "=============================================================="
 echo ""
 
 # -----------------------------------------------------------------

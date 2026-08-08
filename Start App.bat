@@ -3,9 +3,9 @@ setlocal enabledelayedexpansion
 title Weather App CLI - Launcher
 cd /d "%~dp0"
 
-echo ============================================
-echo   Weather App CLI - Windows Launcher
-echo ============================================
+echo ================================================================
+echo   Weather App CLI - Windows Launcher (Was made by Oleh Datsyk)
+echo ================================================================
 echo.
 
 REM -----------------------------------------------------------------
