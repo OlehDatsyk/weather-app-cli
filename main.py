@@ -66,7 +66,7 @@ def render_weather_report(report: WeatherReport, wind_unit: str) -> None:
 
     panel = Panel(
         table,
-        title=f"[bold green]Weather Report — {report.city}, {report.country}[/bold green]",
+        title=f"[bold green]Weather Report - {report.city}, {report.country}[/bold green]",
         border_style="green",
         expand=False,
     )
