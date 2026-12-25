@@ -250,4 +250,5 @@ Check your internet connection. The app shows a friendly message and lets you tr
 
 ## License
 
-This project is provided as-is for personal and educational use.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
